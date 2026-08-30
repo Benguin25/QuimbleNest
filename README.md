@@ -8,12 +8,16 @@ Grid-based snake-RPG. See `spec.md` (authoritative) and `plan.md`.
 npm install
 npm test          # pure sim tests, plain Node
 npm run typecheck # TS strict, no emit
-npx expo start    # Metro; open in a dev build, NOT Expo Go (Skia is native)
+npx expo start    # then scan the QR with the phone
 ```
 
 ## Run on a physical iPhone
 
-Skia and reanimated are native modules, so this needs an EAS **development build**:
+The project is pinned to **Expo SDK 54** so it runs in Expo Go (which bundles
+the Skia and reanimated native modules): `npx expo start`, scan the QR code
+with the phone's camera, and it opens in Expo Go.
+
+Alternatively, an EAS **development build** (the eventual ship path):
 
 ```sh
 npm install -g eas-cli
